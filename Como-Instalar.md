@@ -28,7 +28,8 @@
 ###Para realizar esse processo vá em:
 
 Sistema > Configurações > Na lateral idenfique a sessão Clientes e nela clique no item Configurações e altere os dados da Aba Opções de nome e endereço como informado abaixo:
-    ver print http://awesomescreenshot.com/0925wynh3a
+![Menu Configurações de Clientes](http://imagem.o2ti.com/gitimage/Configurando_Clientes.png)
+
 
 ##2 - Para uso do Moip Checkout:
 
