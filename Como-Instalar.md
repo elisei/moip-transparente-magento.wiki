@@ -3,17 +3,18 @@
 ##1. Em seu admin do seu magento, desative o cache
 
 ###1.1 Vá em Sistema > Gerenciar Cache ver print 
-http://awesomescreenshot.com/0f35wylqe8   
+![Menu Desativar Cache](http://imagem.o2ti.com/gitimage/Menu_desativar_cache.png)
+
 ###1.2 - Selecione os itens e clique em desativar ver print
-http://awesomescreenshot.com/0035wymb79)
+![Desativar Cache](http://imagem.o2ti.com/gitimage/Desativar_Cache.png)
 
 ##2. Desative a Copilação do magento caso esteja ativada:
     
 ###2.1 - Vá em Sistema > Ferramentas > Copilação ver print:
-http://awesomescreenshot.com/0b25wymk8b
+![Menu Desativar Copilação](http://imagem.o2ti.com/gitimage/Menu_Desativar_Copilacao.png)
   
 ###2.2 - Clique em desativar copilação:ver print: 
-http://awesomescreenshot.com/03c5wyms8d
+![Desativar Copilação](http://imagem.o2ti.com/gitimage/Compilacao_Desativado.png)
 
 
 # Pré Requisitos fundamentais do Módulo:
