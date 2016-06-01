@@ -37,11 +37,11 @@ Caso vá utilizar também o Moip Checkout (Carrinho Moip), há necessidade de re
 
 ###2.1 País Padrão, selecione o Brasil:
 Em Sistema > Configurações > Guia Geral > Aba Opções de Países
-ver print: http://awesomescreenshot.com/0aa5wyohc0
+![País Padrão](http://imagem.o2ti.com/gitimage/Configuracao_Sistema_Pais_Padrao.png)
 
 ###2.2 Habilitar Checkout Onepage e Perfil de Acesso ao Checkout:
 Em Sistema > Configurações > Guia vendas item Fechar Pedido > Opções ao Fechar Pedido, habilite o Checkout Onepage e o acesso sem estar logado, ver print:
-http://awesomescreenshot.com/04a5wyotd8
+![Habilitar Checkout](http://imagem.o2ti.com/gitimage/Configuracao_Sistema_Fechar_Pedido.png)
 
 
 # Faça o Download do Arquivo clicando em:
@@ -50,5 +50,16 @@ https://github.com/elisei/moip-transparente-magento/archive/master.zip
 
 
 #Tudo pronto é só descompactar o arquivo baixado e subir para o servidor na pasta root da loja.
+Exemplo de pastas root do site:
 
-#Após isto deslogue e logue novamente no admin. Isto é requerido para corrigir o erro 404 ao acessar o módulo.
+`/public_html`
+`/var/www/html/`
+`/var/www/www.SEU_Site.com.br/`
+
+A pasta root nada mais é que a pasta em que seu magento se encontra.
+
+#Após isto deslogue e logue novamente no admin do Magento.
+
+Isto é requerido para corrigir o erro 404 ao acessar o módulo admin.
+
+Sua instalação está pronta, veja como configurar o módulo:
