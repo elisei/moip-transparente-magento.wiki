@@ -16,4 +16,4 @@ Essa validação pode ser qualquer termo que desejar, exemplo: retornomoipmeusit
 Após clicar em autorizar você será encaminhado ao seu site, se seu cache estiver desativado você já poderá testar.
 
 ##3.Limpe o Cache do Magento
-[Ver Passo 1](https://github.com/elisei/moip-transparente-magento/wiki/Como-Instalar#11-v%C3%A1-em-sistema--gerenciar-cache-ver-print)
+[Ver Passo 1](https://github.com/elisei/moip-transparente-magento/wiki/1---Como-Instalar#1-em-seu-admin-do-seu-magento-desative-o-cache)
