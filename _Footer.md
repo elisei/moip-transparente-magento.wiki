@@ -5,5 +5,6 @@ Navegue:
 3. [Como Configurar o Moip Carrinho](https://github.com/elisei/moip-transparente-magento/wiki/3-Configurar-Checkout-Moip-Carrinho)
 4. [Personalizar o Layout](https://github.com/elisei/moip-transparente-magento/wiki/4---Personaliza%C3%A7%C3%A3o-do-Layout)
 5. [Comprar com 1 Clique](https://github.com/elisei/moip-transparente-magento/wiki/5---Compra-com--1-Clique)
-6. [Recursos e Vantagens do Módulo](https://github.com/elisei/moip-transparente-magento/wiki/Recursos-e-Vantagens-do-M%C3%B3dulo)
-7. Tutoriais em Video (em breve).
+6. [Widgets de Parcelamento](https://github.com/elisei/moip-transparente-magento/wiki/6-Widgets-de-Parcelamento)
+7. [Recursos e Vantagens do Módulo](https://github.com/elisei/moip-transparente-magento/wiki/Recursos-e-Vantagens-do-M%C3%B3dulo)
+8. Tutoriais em Video (em breve).
