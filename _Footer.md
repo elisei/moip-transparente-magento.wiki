@@ -7,4 +7,5 @@ Navegue:
 5. [Comprar com 1 Clique](https://github.com/elisei/moip-transparente-magento/wiki/5---Compra-com--1-Clique)
 6. [Widgets de Parcelamento](https://github.com/elisei/moip-transparente-magento/wiki/6-Widgets-de-Parcelamento)
 7. [Recursos e Vantagens do Módulo](https://github.com/elisei/moip-transparente-magento/wiki/Recursos-e-Vantagens-do-M%C3%B3dulo)
-8. Tutoriais em Video (em breve).
+8. [Demos](https://github.com/elisei/moip-transparente-magento/wiki/8---Demos)
+9. Tutoriais em Video (em breve).
