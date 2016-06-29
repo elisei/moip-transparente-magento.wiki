@@ -1,5 +1,8 @@
 #Configurando Meio de Pagamento
 
+[Siga em Video](https://www.youtube.com/watch?v=ynFuuIt6dKs)
+
+
 ##1. Vá até a sessão Sistema > Configurações > Formas de Pagamento:
 ![Sistema > Configurações > Formas de Pagamento](http://imagem.o2ti.com/gitimage/Sistema_Configuracoes_Formas_de_Pagamento.png)
 
