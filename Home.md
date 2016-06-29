@@ -14,7 +14,7 @@ Oferecemos suporte gratuito para todo o processo de instalação.
 6. [Widgets de Parcelamento](https://github.com/elisei/moip-transparente-magento/wiki/6-Widgets-de-Parcelamento)
 7. [Recursos e Vantagens do Módulo](https://github.com/elisei/moip-transparente-magento/wiki/Recursos-e-Vantagens-do-M%C3%B3dulo)
 8. [Demos](https://github.com/elisei/moip-transparente-magento/wiki/8---Demos)
-9. Tutoriais em Video (em breve).
+9. [Tutoriais em Video] (https://github.com/elisei/moip-transparente-magento/wiki/Tutoriais-em-Video).
 
 #Contatos:
 
