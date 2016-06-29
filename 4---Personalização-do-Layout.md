@@ -1,5 +1,7 @@
 #Uso de pré-cadastro 
 
+[Siga em Video](https://www.youtube.com/watch?v=RE0IIgJtF6o)
+
 Aqui você vai conseguir definir o comportamento do checkout em seu site, vejas as opções disponíveis:
 ![Moip Checkout Configuração de Layout](http://imagem.o2ti.com/gitimage/Moip_Checkout_Configuracao_de_layout.png)
 
