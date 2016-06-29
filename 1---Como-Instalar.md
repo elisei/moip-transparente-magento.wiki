@@ -1,5 +1,7 @@
 # Passo inicial para a Instalação:
 
+[Siga em Video](https://www.youtube.com/watch?v=5e5j407VLGI)
+
 ##1. Em seu admin do seu magento, desative o cache
 
 ###1.1 Vá em Sistema > Gerenciar Cache ver print 
