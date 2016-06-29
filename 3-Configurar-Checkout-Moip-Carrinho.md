@@ -1,5 +1,7 @@
 #Importante
 
+[Siga em Video](https://www.youtube.com/watch?v=9TOlogeGysA)
+
 Antes de iniciar a configuração do checkout certifique-se que realizou o processo descrito em:
 [Guia de Uso do Checkout](https://github.com/elisei/moip-transparente-magento/wiki/1---Como-Instalar#2---para-uso-do-moip-checkout)
 
