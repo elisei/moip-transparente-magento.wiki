@@ -1,6 +1,6 @@
 #1. Habilitar e configurar bibliotecas
 
-[Siga em Video](https://www.youtube.com/watch?v=bJ7-Br7QH7U)
+[Siga em Video](https://www.youtube.com/watch?v=gtX9c_l0Hvo)
 
 
 ![Habilitar e Configurar](http://imagem.o2ti.com/gitimage/Habilitar-Compra-1-Clique.png)
