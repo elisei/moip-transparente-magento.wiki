@@ -1,10 +1,10 @@
-#Guia para a instalação e configuração do módulo
+# Guia para a instalação e configuração do módulo
 
 Nosso módulo é 100% Gratuito para Clientes Moip Pagamentos S/A
 
 Oferecemos suporte gratuito para todo o processo de instalação. 
 
-#Sumário
+# Sumário
 
 1. [Como Instalar](https://github.com/elisei/moip-transparente-magento/wiki/1---Como-Instalar)
 2. [Como Configurar o Moip Transparente](https://github.com/elisei/moip-transparente-magento/wiki/2---Como-Configurar---Moip-Transparente)
@@ -16,7 +16,7 @@ Oferecemos suporte gratuito para todo o processo de instalação.
 8. [Demos](https://github.com/elisei/moip-transparente-magento/wiki/8---Demos)
 9. [Tutoriais em Video] (https://github.com/elisei/moip-transparente-magento/wiki/Tutoriais-em-Video).
 
-#Contatos:
+# Contatos:
 
 Para dǘvidas, sugestões e criticas entre em contato conosco:
 magento@moip.com.br
