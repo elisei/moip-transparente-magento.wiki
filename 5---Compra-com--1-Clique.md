@@ -26,6 +26,6 @@ Já para o tema Porto ficaria:
 
 E Após abrir o arquivo insira o código:
 
-`<?php echo $this->getChildHtml('oneclick-button') ?>`
+`<?php echo $this->getChildHtml('oneclickbuy-button') ?>`
 
 Salve e envie de volta o arquivo ao servidor. 
