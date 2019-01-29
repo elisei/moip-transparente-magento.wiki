@@ -46,9 +46,14 @@ Salve e tente comprar, caso ainda persista o erro analise o console do navegador
 
 Essa ação também pode ser feita para remover css, a lógica é a mesma só muda o <type> para css alocados na pasta skin ficará <type>skin_css</type> para alocados na pasta js (sim tem temas que fazem isso) <type>js_css</type>
 
-Exemplo de aplicação para o tema Porto, pelo console do navegador irá ver alguns conflitos de js e erros de css, para corrigir basta acrescentar essas remoções:
+## 2.1 de aplicação para o tema Porto
+
+Pelo console do navegador irá ver alguns conflitos de js e erros de css, para corrigir basta acrescentar essas remoções:
+
 https://gist.github.com/elisei/927891f72de61a87fbe58a0021c2efe8
-nas tags '<reference name="head">' 
+nas tags '<reference name="head">'
+
+Linhas de ocorrência em que deverá incluir
 https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L9
 https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L60
 https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L123
