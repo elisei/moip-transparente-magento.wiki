@@ -51,10 +51,10 @@ Essa ação também pode ser feita para remover css, a lógica é a mesma só mu
 Pelo console do navegador irá ver alguns conflitos de js e erros de css, para corrigir basta acrescentar essas remoções:
 
 https://gist.github.com/elisei/927891f72de61a87fbe58a0021c2efe8
-nas tags '<reference name="head">'
+nas tags `<reference name="head">`
 
 Linhas de ocorrência em que deverá incluir
-https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L9
-https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L60
-https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L123
+1. Página checkout/cadastro -> https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L9
+2. Página checkout/editAddress -> https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L60
+3. Página de checkout -> https://github.com/elisei/moip-transparente-magento/blob/master/app/design/frontend/base/default/layout/moip_onestepcheckout.xml#L123
 `
