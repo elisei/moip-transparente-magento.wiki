@@ -46,6 +46,8 @@ Em Sistema > Configurações > Guia Geral > Aba Opções de Países
 Em Sistema > Configurações > Guia vendas item Fechar Pedido > Opções ao Fechar Pedido, habilite o Checkout Onepage e o acesso sem estar logado, ver print:
 ![Habilitar Checkout](http://imagem.o2ti.com/gitimage/Configuracao_Sistema_Fechar_Pedido.png)
 
+### Atenção
+O Magento não irá salvar o valor para um item não visível. Por isso pode ser necessário primeiro configurar o "Cliente Precisa Ser Registrado p/ Finalizar Pedido" como não, salvar e então alterar o "Permitir Checkout como Visitante" para sim e salvar novamente.
 
 # Faça o Download do Arquivo clicando em:
 
